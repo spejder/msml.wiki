@@ -46,7 +46,9 @@ Gode spørgsmål at stille efter at have læst ovenstående:
 
 Tja... Opslagene sker på vidt forskellig måder. `leaderList` er væsentlig hurtigere end `leaders`.
 
-`leaders` blev skrevet først. På et tidspunkt var der muligvis et enkelt tilfælde hvor en enkelt leder ikke kom med i `leaderList` men det kan jeg ikke reproducere p.t. og skyldes muligvis data der var kommet lidt forkert over fra Blåt Medlem.
+`leaders` blev skrevet først. 
+
+Desuden ser jeg enkelte tilfælde hvor de giver forskelligt resultat.
 
 **Hvorfor er revisor og revisorsuppleant ikke med i `board`-typen?**
 
