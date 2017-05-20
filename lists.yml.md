@@ -46,9 +46,11 @@ Gode spørgsmål at stille efter at have læst ovenstående:
 
 Tja... Opslagene sker på vidt forskellig måder. `leaderList` er væsentlig hurtigere end `leaders`.
 
-`leaders` blev skrevet først. 
+`leaderList` kræver at lederne også står som medlemmer af enheden (det gør de også i de _fleste_ tilfælde).
 
-Desuden ser jeg enkelte tilfælde hvor de giver forskelligt resultat.
+`leaders` er de ledere der står opført på enhedens "stamkort" i Medlemsservice. I enkelte tilfælde ses det at de ikke er medlemmer af enheden.
+
+Jeg skal ikke kunne siges hvorfor ledere nogen gang ikke står opført som medlemmer af enheden.
 
 **Hvorfor er revisor og revisorsuppleant ikke med i `board`-typen?**
 
