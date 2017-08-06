@@ -40,9 +40,9 @@ Typen kan være:
 * `board`: bestyrelsesmedlemmer (undtaget revisor og revisorsuppleant) -- skal nok trækkes på gruppens enhedsnummer
 * `webmaster`: medlemmer der er webansvarlige -- skal nok trækkes på gruppens enhedsnummer
 
-### Gode spørgsmål at stille efter at have læst ovenstående:
+## Gode spørgsmål at stille efter at have læst ovenstående:
 
-**Hvad er egentlig forskellen på `leaders` og `leaderList`?**
+### Hvad er egentlig forskellen på `leaders` og `leaderList`?
 
 Tja... Opslagene sker på vidt forskellig måder. `leaderList` er væsentlig hurtigere end `leaders`.
 
@@ -52,10 +52,10 @@ Tja... Opslagene sker på vidt forskellig måder. `leaderList` er væsentlig hur
 
 Jeg skal ikke kunne siges hvorfor ledere nogen gang ikke står opført som medlemmer af enheden.
 
-**Hvorfor er revisor og revisorsuppleant ikke med i `board`-typen?**
+### Hvorfor er revisor og revisorsuppleant ikke med i `board`-typen?
 
 Fordi sådan gør vi i B21B :smile:
 
-**Det var dog en sælsom blanding af dansk og engelsk**
+### Det var dog en sælsom blanding af dansk og engelsk
 
 Yes. Maybe det blywer bedre med tiden.
