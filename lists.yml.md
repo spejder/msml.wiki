@@ -40,7 +40,7 @@ Typen kan være:
 * `board`: bestyrelsesmedlemmer (undtaget revisor og revisorsuppleant) -- skal nok trækkes på gruppens enhedsnummer
 * `webmaster`: medlemmer der er webansvarlige -- skal nok trækkes på gruppens enhedsnummer
 
-Gode spørgsmål at stille efter at have læst ovenstående:
+### Gode spørgsmål at stille efter at have læst ovenstående:
 
 **Hvad er egentlig forskellen på `leaders` og `leaderList`?**
 
