@@ -40,6 +40,8 @@ Typen kan være:
 * `board`: bestyrelsesmedlemmer (undtaget revisor og revisorsuppleant) -- skal nok trækkes på gruppens enhedsnummer
 * `webmaster`: medlemmer der er webansvarlige -- skal nok trækkes på gruppens enhedsnummer
 
+Jeg har bemærket at nyoprettede enheder ikke nødvendighvis får tildelt en organisationskode (fx 2227-1). Man kan derfor i stedet for parameteren `org` bruge parameteren `id` der er Odoos interne id for enheden (du skal nok have gang i Chromes inspector eller lignende for at aflure id'et i et af de AJAX-requests Medlemsservice laver for at finde det).
+ 
 ## Gode spørgsmål at stille efter at have læst ovenstående:
 
 ### Hvad er egentlig forskellen på `leaders` og `leaderList`?
