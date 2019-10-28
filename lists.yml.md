@@ -1,6 +1,6 @@
 Konfigurationen med hvilke data der skal synkroniseres til hvilke malinglister lægges i en YAML-fil ved navn `lists.yml` og denne placeres i enten den folder man kører `msml` kommandoen fra eller en underfolder til denne ved navn `config`.
 
-Et omfattende eksempel findes på [GitHub](https://github.com/spejder/msml/blob/master/examples/lists.yml) (det er faktisk listekonfigurationen for [Bellahøj 21st Barking](http://b21b.dk)). 
+Et omfattende eksempel findes på [GitHub](https://github.com/spejder/msml/blob/master/examples/lists.yml) (det er faktisk listekonfigurationen for [Bellahøj 21st Barking](https://b21b.dk)). 
 
 Efter `lists.yml` er læst kigges der efter en `lists.override.yml` og hvis den findes overskriver værdierne heri værdierne i `lists.yml`. Der ledes efter `lists.override.yml` i samme foldere som efter `lists.yml`.
 
