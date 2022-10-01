@@ -34,6 +34,7 @@ Typen kan være:
 * `leaders`: -- de der er markeret som ledere i enheden
 * `leaderList`: -- de der er markeret som ledere i enheden og dens underenheder
 * `members`: -- medlemmer af en enhed der _ikke_ har lederfunktion
+* `waitingListMembers`: -- personer på venteliste til den pågældende enhed
 * `gruppeleder`: -- skal nok trækkes på gruppens enhedsnummer
 * `bestyrelsesformand`: -- skal nok trækkes på gruppens enhedsnummer
 * `gruppekasserer`: -- skal nok trækkes på gruppens enhedsnummer
